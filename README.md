@@ -2,7 +2,8 @@
 
 Upload PDFs (policies, manuals, notes) and ask questions. Answers are generated **only** from retrieved passages and show the source document and page number.
 
-##App link: https://karthik-rag-chatbot.streamlit.app/
+##App link: 
+https://karthik-rag-chatbot.streamlit.app/
 
 ## Architecture
 PDF -> pypdf (per page + metadata) -> LangChain splitter (800/120) -> all-MiniLM-L6-v2 embeddings -> FAISS -> top-k retrieval -> Groq LLM with strict prompt -> answer + sources. See `architecture.png`.
