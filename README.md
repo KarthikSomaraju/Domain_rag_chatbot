@@ -2,7 +2,7 @@
 
 Upload PDFs (policies, manuals, notes) and ask questions. Answers are generated **only** from retrieved passages and show the source document and page number.
 
-##App link: 
+## App link
 https://karthik-rag-chatbot.streamlit.app/
 
 ## Architecture
